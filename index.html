@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>AwesomeFont Finder - Cari Kode Font Awesome Instan & Cepat</title>
+    <meta name="description" content="Aplikasi pencari kode Font Awesome 6 Free tercepat. Cari, klik, dan salin tag HTML, nama Class, atau CSS Unicode dengan mudah untuk kebutuhan desain grafis, UI/UX, dan coding.">
+    <meta name="keywords" content="font awesome, fontawesome finder, cari icon, copy icon font awesome, salin kode font awesome, template font awesome, desain web, UI UX">
+    
+    <!-- Font Awesome 6 Free CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Glow Overlay effects -->
+    <div class="glow-effect"></div>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <button id="themeToggle" class="theme-btn" title="Ubah Tema Mode">
+                <i class="fa-solid fa-sun"></i>
+            </button>
+            <div class="logo-wrapper">
+                <i class="fa-solid fa-wand-magic-sparkles logo-icon"></i>
+            </div>
+            <h1>AwesomeFont<span>Finder</span></h1>
+            <p class="subtitle">Cari dan salin kode Font Awesome 6 Free secara instan untuk kebutuhan desain, presentasi, UI/UX, atau coding web Anda.</p>
+        </header>
+
+        <!-- Control Panel -->
+        <section class="control-panel">
+            <div class="search-wrapper">
+                <input type="text" id="searchInput" class="search-input" placeholder="Cari icon (contoh: komputer, email, rumah, setting, user)..." autofocus>
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <kbd class="keyboard-hint">/</kbd>
+                <button id="clearSearch" class="clear-search-btn" title="Bersihkan Pencarian">
+                    <i class="fa-solid fa-circle-xmark"></i>
+                </button>
+            </div>
+            
+            <div class="config-row">
+                <div class="copy-format-selector">
+                    <label>Format Salin Default:</label>
+                    <div class="format-options">
+                        <button class="format-btn active" data-format="html" id="formatHtmlBtn">HTML Tag</button>
+                        <button class="format-btn" data-format="class" id="formatClassBtn">Class</button>
+                        <button class="format-btn" data-format="unicode" id="formatUnicodeBtn">CSS Unicode</button>
+                    </div>
+                </div>
+                
+                <div class="stats-info">
+                    Menampilkan <span id="statsCount">0</span> Icon
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Filters -->
+        <nav class="categories-container" id="categoriesContainer" aria-label="Kategori Icon">
+            <!-- Dynamically populated categories -->
+        </nav>
+
+        <!-- Icon Grid -->
+        <main class="icons-grid" id="iconsGrid">
+            <!-- Dynamically populated cards -->
+        </main>
+
+        <!-- No Results Found State -->
+        <div id="noResultsState" class="no-results hidden">
+            <i class="fa-solid fa-magnifying-glass-minus"></i>
+            <h3>Icon Tidak Ditemukan</h3>
+            <p>Tidak ada hasil untuk kata kunci tersebut. Coba cari dengan kata kunci lain (seperti "rumah", "telepon", "arrow", "computer").</p>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Application Script -->
+    <script src="icons.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
